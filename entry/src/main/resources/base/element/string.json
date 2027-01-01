@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "智能宿舍自动化规则编排与 Mock 联动实验室"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "栖居智联：条件规则、设备联动、执行日志与本地持久化"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "栖居智联"
+    }
+  ]
+}

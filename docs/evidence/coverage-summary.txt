@@ -1,0 +1,6 @@
+Hypium 本地单元测试覆盖率摘要
+统计范围：entry 模块源码（含未被课设功能直接引用的 EntryAbility、EntryBackupAbility）
+行：438/643 (68.1%)
+函数：37/60 (61.7%)
+分支：119/222 (53.6%)
+说明：业务核心 RuleEngine / StateCodec / Defaults / Catalog 已在单测中直接覆盖；覆盖率不是评分指标，仅作补充证据。

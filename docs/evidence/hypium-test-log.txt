@@ -1,0 +1,27 @@
+Hypium 本地单元测试运行日志（从框架原始输出中提取关键行；已去除本机路径）
+[Hypium]栖居智联规则引擎单元测试 suiteStart print success
+[Hypium][pass]N01 默认夏夜场景：命中3条规则，2项低优先级动作被冲突跳过 ; consuming 1ms
+[Hypium][pass]N02 双条件AND：温度和湿度都满足时触发降温动作 ; consuming 0ms
+[Hypium][pass]N03 双条件AND：只满足温度、不满足湿度时不触发 ; consuming 1ms
+[Hypium][pass]N04 停用规则不参与演练，不执行也不计入顺位 ; consuming 1ms
+[Hypium][pass]N05 冲突处理：R1优先级更高，锁定空调和风扇，R4动作被跳过 ; consuming 0ms
+[Hypium][pass]N06 同优先级按规则编号升序，先执行的高优先级规则保持设备控制权 ; consuming 1ms
+[Hypium][pass]N07 没有规则命中时设备保持不变，日志仍保留每条规则的评估 ; consuming 1ms
+[Hypium][pass]B01 阈值边界：温度等于28、湿度等于60时 >= 条件应触发 ; consuming 0ms
+[Hypium][pass]B02 阈值边界：温度低于阈值1度时不触发 ; consuming 0ms
+[Hypium][pass]B03 边界值：光照为0且有人在寝时补光，无人时不补光 ; consuming 0ms
+[Hypium][pass]B04 环境越界值会被归一到可调范围 ; consuming 0ms
+[Hypium][pass]B05 极端环境：38度、90%湿度同时命中高温与高湿规则，冲突仍由R1裁定 ; consuming 1ms
+[Hypium][pass]E01 异常输入：空规则名称无法通过校验 ; consuming 0ms
+[Hypium][pass]E02 异常输入：温度阈值超出16到38范围被拒绝 ; consuming 0ms
+[Hypium][pass]E03 异常输入：有人条件填2被拒绝，只接受1或0 ; consuming 0ms
+[Hypium][pass]E04 异常输入：没有条件或没有动作的规则均被校验拒绝 ; consuming 0ms
+[Hypium][pass]E05 异常数据：空条件规则进入引擎不会崩溃，也不会命中 ; consuming 1ms
+[Hypium][pass]E06 异常输入：损坏的JSON存档返回null ; consuming 0ms
+[Hypium][pass]E07 异常输入：版本不匹配的存档返回null ; consuming 0ms
+[Hypium][pass]E08 异常输入：缺少rules字段的存档返回null ; consuming 0ms
+[Hypium][pass]P01 持久化回环：规则启停、设备、环境和演练记录可完整编码再解码 ; consuming 1ms
+[Hypium]栖居智联规则引擎单元测试 suiteDone print success
+[Hypium]total cases:21;failure 0,error 0,pass 21; consuming 8ms
+[Hypium][end] run suites end
+OHOS_REPORT_RESULT: stream=Tests run: 21, Failure: 0, Error: 0, Pass: 21, Ignore: 0
